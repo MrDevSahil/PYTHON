@@ -6,3 +6,4 @@
 | 2 | Input | - |
 | 3 | Functions | - |
 | 4 | OOPS Classes | - |
+| 5 | OOPS Inharitance | - |
